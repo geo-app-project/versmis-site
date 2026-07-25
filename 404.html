@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Not found — Versmis</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+<script>(function(){try{var m=localStorage.getItem("versmis-theme")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light");document.documentElement.setAttribute("data-theme",m);}catch(e){}})();</script>
+</head>
+<body>
+<header class="nav">
+  <a href="/index.html" class="brand">versmis</a>
+  <nav class="links" aria-label="Primary">
+    <a href="/index.html">home</a>
+    <a href="/apps.html">apps</a>
+    <a href="/about.html">about</a>
+    <a href="/contact.html">contact</a>
+    <a href="/legal.html">legal</a>
+  </nav>
+  <div class="tools">
+    <button class="theme-btn" id="themeBtn" aria-label="Toggle light and dark theme"><span id="themeIcon">◐</span> <span id="themeLabel">theme</span></button>
+  </div>
+</header>
+
+<main>
+  <p class="cmd"><span class="p">versmis:~$</span> <span class="k">cd <span id="path">requested-page</span></span></p>
+  <h1 class="title">404 — not found</h1>
+  <p class="sub">bash: no such file or directory. The page you were looking for isn’t here.</p>
+  <p style="margin-top:8px;"><a class="btn" href="/index.html">cd ~ (back home)</a></p>
+</main>
+
+<footer class="foot">
+  <div class="in">
+    <div class="cols">
+      <a href="/index.html">home</a>
+      <a href="/apps.html">apps</a>
+      <a href="/about.html">about</a>
+      <a href="/contact.html">contact</a>
+      <a href="/legal.html">legal</a>
+      <a href="/privacy.html">privacy</a>
+    </div>
+    <p class="legal">© 2026 Versmis Ltd. Versmis Ltd is registered in England and Wales under company number 17350445. Registered office: 71–75 Shelton Street, Covent Garden, London, WC2H 9JQ. Contact: admin@versmis.com.</p>
+  </div>
+</footer>
+<script src="script.js"></script>
+<script>try{document.getElementById("path").textContent=location.pathname.replace(/^\//,"")||"requested-page";}catch(e){}</script>
+</body>
+</html>
