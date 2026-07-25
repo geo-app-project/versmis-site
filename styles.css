@@ -88,8 +88,7 @@ p.body.muted { color: var(--muted); }
 .doc h2 { font-size: 17px; margin: 28px 0 8px; letter-spacing: -.01em; }
 .doc p, .doc li { font-size: 14.5px; color: var(--ink); max-width: 66ch; }
 .doc ul { padding-left: 18px; }
-.doc .note { font-family: var(--mono); font-size: 12px; color: var(--muted); background: var(--surface-2); border: 1px solid var(--line); border-left: 3px solid var(--accent); border-radius: 6px; padding: 10px 13px; margin: 0 0 22px; }
-.doc .upd { font-family: var(--mono); font-size: 12px; color: var(--muted); margin-top: 4px; }
+.doc .upd { font-family: var(--mono); font-size: 12px; color: var(--muted); margin-top: 4px; margin-bottom: 4px; }
 
 footer.foot { border-top: 1px solid var(--line); margin-top: 46px; flex-shrink: 0; }
 footer.foot .in { width: 100%; max-width: var(--maxw); margin: 0 auto; padding: 24px clamp(16px,5vw,44px) 48px; }
